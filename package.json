@@ -1,0 +1,23 @@
+{
+  "name": "arkor-do-counter",
+  "private": true,
+  "scripts": {
+    "dev": "UPWIND_DURABLE_OBJECTS='[{\"name\":\"COUNTERS\",\"module\":\"src/objects/counter.ts\",\"className\":\"Counter\"}]' upwind dev",
+    "build": "next build",
+    "upwind:build": "UPWIND_DURABLE_OBJECTS='[{\"name\":\"COUNTERS\",\"module\":\"src/objects/counter.ts\",\"className\":\"Counter\"}]' upwind build"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@stayingupwind/sdk": "0.4.0"
+  },
+  "devDependencies": {
+    "upwind": "0.4.0",
+    "@stayingupwind/adapter": "0.4.0",
+    "@cloudflare/workers-types": "^4.20260101.0",
+    "typescript": "^5.7.0",
+    "@types/react": "^19.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
